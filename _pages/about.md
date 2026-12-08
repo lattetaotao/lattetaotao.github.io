@@ -62,7 +62,7 @@ My research interests include:
         <br>
         <strong>Tao Wang</strong>, Shin Yee Khoo, Zhi Chao Ong, Pei Yi Siow, Teng Wang.
         <br>
-        <em> Mechanical Systems and Signal Processing</em>, 2026
+        <em> Mechanical Systems and Signal Processing</em>, 2026 (TOP) <a href="https://github.com/lattetaotao">[code]</a>
         <p></p>
         <p>We propose dual-hierarchical multi-scale distance similarity entropy (DHMDSEn), 
             which combines complementary phase-shifted hierarchical decompositions with multi-scale distance similarity entropy to improve information utilization and robustly characterize vibration signal complexity.
