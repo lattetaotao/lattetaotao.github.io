@@ -24,7 +24,6 @@ My research interests include:
 - Nonlinear time-series analysis
 - Entropy-based feature extraction
 - Intelligent fault diagnosis for rotating machinery
-- Generative models for data augmentation
 - Few-shot learning and learning with limited labeled data
 
 
