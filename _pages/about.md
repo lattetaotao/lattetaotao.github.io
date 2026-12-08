@@ -32,6 +32,9 @@ My research interests include:
 
 [//]: # (- *2024.09 - Now*&ensp;Postdoctoral researcher in School of Information Science and Technology, University of Science and Technology of China, Hefei, China.)
 
+# 💼 Work Experience
+
+- *2022.07 - 2023.02*&ensp;Technician (High-Speed Gearbox Design), Technology Center, Chongqing Gearbox Co., Ltd., Chongqing, China.
 
 # 🎓 Education
 
