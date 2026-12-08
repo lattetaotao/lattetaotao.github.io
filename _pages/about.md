@@ -105,42 +105,6 @@ My research interests include:
 </div>
 </div>
 
-
-<div class='paper-box'>
-    <div class='paper-box-image' style="text-align:center;">
-        <img src='images/EnSeqInfo.jpg' alt="sym" style="max-width:80%; height:auto; margin:auto; vertical-align:middle">
-    </div>
-    <div class='paper-box-text'>
-        <a href="https://www.sciencedirect.com/science/article/pii/S0952197625007602">
-            <papertitle> An enhanced generative adversarial network for longer vibration time data generation under variable operating conditions for imbalanced bearing fault diagnosis </papertitle>
-        </a>
-        <br>
-        Teng Wang, Zhi Chao Ong, Shin Yee Khoo, Pei Yi Siow, <strong>Tao Wang</strong>.
-        <br>
-        <em> Engineering Applications of Artificial Intelligence</em>, 2025 (TOP) <a href="https://github.com/GeneAIhub/GeneAIhub">[code]</a>
-        <p></p>
-        <p>We propose an enhanced generative adversarial network for generating longer vibration time data to improve imbalanced bearing fault diagnosis under variable operating conditions.</p>
-    </div>
-</div>
-
-
-<div class='paper-box'>
-    <div class='paper-box-image' style="text-align:center;">
-        <img src='images/SeqInfo.jpg' alt="sym" style="max-width:80%; height:auto; margin:auto; vertical-align:middle">
-    </div>
-    <div class='paper-box-text'>
-        <a href="https://www.sciencedirect.com/science/article/pii/S0263224124022292#f0005">
-            <papertitle> SeqInfo-SAWGAN-GP: Adaptive feature extraction from vibration time data under variable operating conditions for imbalanced bearing fault diagnosis </papertitle>
-        </a>
-        <br>
-        Teng Wang, Zhi Chao Ong, Shin Yee Khoo, Pei Yi Siow, <strong>Tao Wang</strong>.
-        <br>
-        <em> Measurement</em>, 2025 <a href="https://github.com/GeneAIhub/GeneAIhub">[code]</a>
-        <p></p>
-        <p>We propose SeqInfo-SAWGAN-GP, a generative model conditioned on sequence information, to enhance the diversity of synthetic time-series data under varying operating conditions and address the scarcity of fault data.</p>
-    </div>
-</div>
-
 # 🏅 Honors and Awards
 - *2025.10*&ensp;Top 10% SCI Journal Publication Incentive, Faculty of Engineering, Universiti Malaya
 - *2025.06 - 2026.02*&ensp;Graduate Research Assistantship, Universiti Malaya — Project: Advanced Vibration Assessment and Diagnosis Using Entropy Features and Machine Learning Techniques
