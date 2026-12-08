@@ -52,7 +52,7 @@ author_profile: true
         <br>
         <strong>Tao Wang</strong>, Shin Yee Khoo, Zhi Chao Ong, Pei Yi Siow, Teng Wang.
         <br>
-        <em>Mechanical Systems and Signal Processing</em>, 2026
+        <em>Mechanical Systems and Signal Processing</em>, 2026 (TOP) <a href="https://github.com/lattetaotao">[代码]</a>
         <p></p>
         <p>本文提出双层次多尺度距离相似熵（DHMDSEn），将互补相移层次分解与多尺度距离相似熵相结合，以提高信息利用率，并实现振动信号复杂性的稳健表征。基于实验室风力发电机齿轮箱数据集和真实工业数据集的实验结果表明，该方法的平均故障诊断准确率分别达到91.22%和99.98%，优于现有的层次熵方法。</p>
     </div>
@@ -88,7 +88,7 @@ author_profile: true
         <br>
         <strong>Tao Wang</strong>, Shin Yee Khoo, Zhi Chao Ong, Pei Yi Siow, Teng Wang.
         <br>
-        <em>Reliability Engineering & System Safety</em>, 2025 (TOP) <a href="https://github.com/GeneAIhub/GeneAIhub">[代码]</a>
+        <em>Reliability Engineering & System Safety</em>, 2025 (TOP) <a href="https://github.com/lattetaotao">[代码]</a>
         <p></p>
         <p>本文提出一种用于滚动轴承故障诊断的熵度量方法——距离相似熵（DSEN）。该方法通过逐元素距离和高斯相似度捕捉信号中的细微局部变化，并通过估计相似度分布实现准确的复杂性度量，从而提高故障诊断的准确性和可靠性。</p>
     </div>
