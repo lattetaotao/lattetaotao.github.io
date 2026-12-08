@@ -39,7 +39,7 @@ My research interests include:
 
 - *2019.09 - 2022.06*&ensp;M.Sc. in Mechanical Engineering, School of Mechanical Science and Engineering, Northeast Petroleum University, Daqing, China. <a href="https://jxkxygcxy.nepu.edu.cn/"><img class="svg" src="/images/NEPU.png" width="16pt"></a>
 
-- *2015.09 - 2019.06*&ensp;B.Eng. in Mechatronic Engineering, School of Mechanical, Electrical and Aerospace Engineering, Xichang University, Xichang, China. <a href="https://www.xcc.edu.cn/jxydqgc/366143/366139/index.html"><img class="svg" src="/images/XCC.png" width="16pt"></a>
+- *2015.09 - 2019.06*&ensp;B.Eng. in Mechatronic Engineering, School of Mechanical, Electrical and Aerospace Engineering, Xichang University, Xichang, China. <a href="https://www.xcc.edu.cn/jxydqgc/366143/366139/index.html"><img class="svg" src="/images/xcc.png" width="16pt"></a>
 
 [//]: # (- *2012.09 - 2016.06*&ensp;B.Sc. in School of Electrical Engineering and Automation, Hefei University of Technology, Hefei, China. <a href="https://en.hfut.edu.cn/"><img class="svg" src="/images/hfut.png" width="16pt"></a> )
 
