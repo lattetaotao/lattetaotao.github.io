@@ -103,7 +103,7 @@ My research interests include:
         <br>
         <strong>Tao Wang</strong>, Shin Yee Khoo, Zhi Chao Ong, Pei Yi Siow, Teng Wang.
         <br>
-        <em>  Reliability Engineering & System Safety</em>, 2025 (TOP) <a href="https://github.com/GeneAIhub/GeneAIhub">[code]</a>
+        <em>  Reliability Engineering & System Safety</em>, 2025 (TOP) <a href="https://github.com/lattetaotao">[code]</a>
         <p></p>
         <p>We propose an entropy-based method, DSEN, for bearing fault diagnosis. It captures subtle local variations through element-wise distance and Gaussian similarity,
           and estimates similarity distributions to achieve accurate complexity measurement, thereby enhancing diagnostic accuracy and reliability.
